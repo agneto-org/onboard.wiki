@@ -1,5 +1,3 @@
-# Learning Plan
-
 A structured 4-week program to get you productive with our technology stack.
 
 ## Week 1: Environment Setup & Fundamentals

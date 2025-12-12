@@ -202,14 +202,4 @@ Settings → Proxy → Turn off system proxy
 
 ---
 
-## Sign-Off
-
-Once all items are checked:
-
-1. ✅ Notify your mentor that setup is complete
-2. ✅ Schedule a walkthrough if needed
-3. ✅ Begin [[Learning Plan|Week 1 of the Learning Plan]]
-
----
-
 **← Previous**: [[Resources]] | **Back to**: [[Home]]

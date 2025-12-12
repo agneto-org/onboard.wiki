@@ -1,5 +1,3 @@
-# Resources
-
 Curated learning materials, documentation, and references.
 
 ## Required Tutorials

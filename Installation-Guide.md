@@ -31,21 +31,14 @@ Step-by-step instructions for setting up your development environment.
 1. Download Visual Studio 2022 from https://visualstudio.microsoft.com
 2. Launch the installer and select these **workloads**:
    - ✅ ASP.NET and web development
-   - ✅ .NET desktop development
    - ✅ Data storage and processing
 
 3. Under **Individual Components**, also select:
    - ✅ Git for Windows
    - ✅ GitHub extension for Visual Studio
 
-4. Complete installation and sign in with your Microsoft account
+4. Complete installation and sign in with your Agneto account
 
-### Recommended Extensions
-
-After installation, install these extensions via `Extensions → Manage Extensions`:
-- CodeMaid
-- Productivity Power Tools
-- ResXManager (for localization)
 
 ---
 

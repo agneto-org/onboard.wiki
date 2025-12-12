@@ -1,5 +1,3 @@
-# Setup Checklist
-
 Verify your development environment is properly configured before starting the learning plan.
 
 ## Environment Verification

@@ -1,5 +1,3 @@
-# Technology Stack
-
 Our development environment is built on the .NET ecosystem with supporting tools for testing, deployment, and project management.
 
 ## Stack Overview

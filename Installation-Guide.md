@@ -1,5 +1,3 @@
-# Installation Guide
-
 Step-by-step instructions for setting up your development environment.
 
 > ⏱️ **Estimated time**: 2-3 hours for complete setup

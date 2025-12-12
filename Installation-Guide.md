@@ -4,7 +4,7 @@ Step-by-step instructions for setting up your development environment.
 
 ## Prerequisites
 
-- Windows 10/11 (64-bit)
+- Windows 11 (64-bit)
 - Administrator access to your machine
 - GitHub account with organization access
 - Work email address
